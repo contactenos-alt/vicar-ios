@@ -1,0 +1,12 @@
+workflows:
+  ios-build:
+    name: iOS Build
+    max_build_duration: 60
+    environment:
+      xcode: latest
+    scripts:
+      - name: Build iOS app
+        script: |
+          echo "Starting iOS build"
+    artifacts:
+      - build/ios/ipa/*.ipa
